@@ -1,0 +1,13 @@
+C202 / A62U12-001
+Predicting a central spin from a noisy cubic shell, v1
+
+Copyright (c) 2026 Mark Gladden and AbPh contributors.
+
+The AbPh-owned Lean source, included manuscript PDF and accompanying native
+coverage note are available under the Apache License, Version 2.0.
+Mark Gladden authored and directed the research. Phaedrus assisted with
+research and original finite proof sources. DOT and OpenAI Codex contributed
+native and portable Lean proofs, checking and review.
+
+Mathlib and its pinned dependencies retain their original notices,
+attributions and license terms in their respective source repositories.

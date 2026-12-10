@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C202.selectedPhysicalLaw",
+    "C202.weakPrediction",
+    "C202.weakLimits",
+    "C202.conditionalPatternIndependence",
+    "C202.strongPrediction",
+    "C202.inverseRadiusThreshold",
+    "C202.oppositePanelProfileLaw"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
